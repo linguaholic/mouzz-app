@@ -130,6 +130,7 @@ Full privacy policy: [mouzz.dev/privacy](https://mouzz.dev/privacy)
 - Website: [mouzz.dev](https://mouzz.dev)
 - Mouzz Pro: [mouzz.dev/pro](https://mouzz.dev/pro)
 - Changelog: [mouzz.dev/pro/changelog](https://mouzz.dev/pro/changelog)
+- Release notes for every version: [Releases](https://github.com/linguaholic/mouzz-app/releases)
 - Support: support@mouzz.dev
 - Security: see [SECURITY.md](SECURITY.md)
 
